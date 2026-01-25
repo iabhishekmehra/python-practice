@@ -45,4 +45,3 @@ del rectangle.length
 
 rectangle.length = 14
 
-few[frwe]prlw]
